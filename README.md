@@ -1,5 +1,6 @@
 #Pizzeria Web <br>
-Progetto di Gruppo: Yaya Negro, Nikita Scammer, Federico Cancian <br>
--Sviluppatore Yaya Negro: Assegnato al menù pizze <br>
--Sviluppatore Nikita Scammer: assegnato al menù dolci <br>
--Sviluppatore Federico Cancian: assegnato al menù bevande <br>
+Progetto di Gruppo: A-B-C <br>
+ogni sviluppatore deve aggiungere due portate nel proprio menù <br>
+-Sviluppatore a: Assegnato al menù pizze <br>
+-Sviluppatore b: assegnato al menù dolci <br>
+-Sviluppatore c: assegnato al menù bevande <br>
